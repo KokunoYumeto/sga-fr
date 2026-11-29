@@ -1,5 +1,7 @@
 # SGA en français
 
+**À lire en ligne :** SGA 4 ([français](https://kokunoyumeto.github.io/ega-fga-sga/fr/sga4/)); SGA 4½ ([français](https://kokunoyumeto.github.io/ega-fga-sga/fr/sga4-half/)); SGA 5 ([français](https://kokunoyumeto.github.io/ega-fga-sga/fr/sga5/)); SGA 6 ([français](https://kokunoyumeto.github.io/ega-fga-sga/fr/sga6/)); SGA 7 ([français](https://kokunoyumeto.github.io/ega-fga-sga/fr/sga7/)). Sur le site, chaque énoncé et chaque paragraphe numéroté a sa propre adresse, les renvois sont des liens et le texte se cherche ; le site est construit à partir de ce dépôt.
+
 Ce dépôt contient les textes français du Séminaire de géométrie algébrique du Bois Marie (SGA) d’Alexander Grothendieck et de ses collaborateurs, en LaTeX, vérifiés par IA page par page sur les scans de l’imprimé. Il contient les livres de lecture de SGA 4½, SGA 5, SGA 6 et SGA 7 I et II, chacun sous trois formes : texte diplomatique, texte corrigé avec apparat critique, texte de lecture, en PDF et en LaTeX.
 
 ## Quel livre lire
