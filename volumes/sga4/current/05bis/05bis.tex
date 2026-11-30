@@ -268,7 +268,7 @@ $D$-topos si les conditions suivantes sont réalisées:
 
 \begin{enonce*}[remark]{Remarque}
 La condition (b) peut encore s'exprimer, compte tenu de (a), en disant
-que le foncteur $m_{\ast}$ est exact à gauche\nde{Il faut prendre garde que dans une catégorie fibrée, $m_\star$ est adjoint à gauche de $m^\star$ et donc est exact à droite tautologiquement, cf. [\SGA 1 VI.10], ce qui explique les formules $f_{\ast} = m^{\ast}$ et $f^{\ast}=m_{\ast}$.}.
+que le foncteur $m_{\ast}$ est exact à gauche.
 \end{enonce*}
 
 Lorsque $D = \Delta$ (\resp $\Delta \times \Delta$) on parlera
@@ -296,8 +296,7 @@ de $D$ si et seulement si les conditions suivantes sont réalisées:
     $\mathcal{E}_i$ est un topos.
 
 \item Pour tout morphisme $m : i \to j$ de $D$, le foncteur $m^{\ast}$ est exact à
-    droite\nde{Cf. note précédente. Autrement dit,  la famille de foncteurs $((m_{\ast})^\circ,(m^{\ast})^\circ)$ définit un système compatible de morphismes de topos $\mathcal{E}_i^\circ\rightarrow
-    \mathcal{E}_j^\circ$.}
+    droite
 \end{enumerate}
 \end{enonce*}
 
@@ -358,10 +357,7 @@ Enfin, si $X$ et $X'$ sont deux objets semi-simpliciaux de $B$ (ou de $B/S$)
 et $$u : X \to X'$$ un morphisme fonctoriel. Nous introduirons pour des
 raisons techniques l'objet $$[X |_{u} X']$$ calculé dans la catégorie
 $\Delta^{\circ}B$. Celui-là s'interprète comme un objet simplicial
-double\nde{En clair, avec l'ordre habituel sur les indices, on a
-$$[[X |_u X']]_{(n,m)}=\displaystyle\mathop{\overbrace{X_m \times_{X'_m} X_m
-    \times \ldots \times_{X'_m} X_m}}^{n+1 \text{ fois }}$$ avec les
-    fonctorialités déduites de celles sur les facteurs.}
+double
  de $B$ que nous noterons alors $[[X |_u X']]$:
 On dispose en effet d'un isomorphisme canonique de catégories:
 $$
@@ -682,10 +678,7 @@ pour les foncteurs dérivés du type $$\sisi{\RR^{+}}{R} \Gamma(\varphi_{\ast})
 $\varphi:(E,A)\to (E',A')$ est un morphisme de $D$-topos annelé (\cf
 (\hyperref[Vbis.subsubsec1.3.6]{1.3.6})). [Si $(S,
   \mathcal{O}_S)$ est un topos annelé, nous notons $D^{+}(S,
-  \mathcal{O}_S)$ la catégorie dérivée \sisi{}{bornée inférieurement}\nde{
-  Si $f: (S,\mathcal{O}_S)\rightarrow (T,\mathcal{O}_T)$ est un morphisme plat de topos annelés,
-  on note simplement $f^*$ (et non $L^+(f^*)$) le foncteur dérivé $$f^*:\ D^+(S,\mathcal{O}_S)
-  \rightarrow D^+(T,\mathcal{O}_T)$$ comme dans la version initiale.}
+  \mathcal{O}_S)$ la catégorie dérivée \sisi{}{bornée inférieurement}
   de la catégorie des $\mathcal{O}_S$-modules de $S$].
 
 \subsubsection{}\etiquette[1.3.9]{Vbis.subsubsec1.3.9}
@@ -895,18 +888,7 @@ L'image de $\bar{\theta}^{\ast}$ se trouve dans la sous-catégorie pleine de
 $\Mod(\Ysheaf{\Gamma}(E), A)$ formée des sections cocartésiennes de
 $\Ysheaf{\Gamma}(D, \Ysheaf{\Mod}(E, A))$: nous noterons
 $\Ysheaf{\Gamma}^{\text{cocart}}(D, \Ysheaf{\Mod}(E, A))$ cette dernière
-catégorie\nde{Traduisons : un $D$-topos annelé augmenté est la donnée d'un
-système compatible de morphismes de $S$-topos
-$$(m^*,m_*):E_j\rightarrow E_i$$ où $m\in\Hom_D(i,j)$. La catégorie des
-sections cocartésiennes est la catégorie des données de descente dont les
-objets sont les familles $F_i\in\text{Ob}(E_i)$ munis de cocycles
-d'isomorphismes $$F_j \isomto m^*F_i.$$ Le foncteur qui à tout objet $F$ sur
-$S$ associe le foncteur constant de valeur $F$ est l'image inverse d'un
-morphisme de topos $$\epsilon:\ \Gamma(S\times D)\rightarrow S$$ induisant le
-morphisme de topos annelé de \hyperref[Vbis.subsubsec2.1.3]{2.1.3}. Le couple
-$(\bar\theta_*,\bar\theta^*)$ est alors simplement induit par la composition
-de morphismes  de topos $\bar\theta=\epsilon\circ\Gamma(\theta):\
-\Gamma(E)\rightarrow S$ (cf. \hyperref[Vbis.prop1.2.15]{1.2.15}).}
+catégorie
 
 \begin{enonce*}{Définition 2.2.2}\etiquette[2.2.2]{Vbis.def2.2.2}
 On dit que $\theta$ est une \emph{augmentation} de descente effective si
@@ -1130,24 +1112,6 @@ La catégorie $\Add(D)$, définie à équivalence près par
 (\hyperref[Vbis.par2.3.1.3]{2.3.1.3}) s'appellera la \emph{catégorie additive
 engendrée par $D$}.
 
-%% problème de compilation !
-
-%\nde{En termes plus concrets, implicitement utilisés plus bas, les
-%objets de $\Add(D)$ sont les suites finies
-%$$[i_1]\oplus\cdots\oplus[i_n]:=(i_1,\cdots,i_n)$$ d'objets de $D$ avec des morphismes dans
-%$\Add(D)$ définis par les règles
-%\begin{itemize}
-%  \item  la suite vide est l'objet nul ;
-%  \item pour tout $i,j\in\text{ob}(D),\ \Hom([i],[j])=\ZZ^{\Hom_D(i,j)}$
-%      ;
-%  \item pour toute famille finie $(i),(j)$ d'objets de $D$, $\Hom(\oplus
-%      [i],\oplus[j])=\prod\Hom([i],[j])$,
-%\end{itemize}  tandis que les règles de composition se déduisent de celles de $D$ par bilinéarité. Avec cette présentation, $r_D$ est le foncteur tautologique
-%$i\rightsquigarrow [i]$ et si $F$ est un foncteur de $D$ dans une catégorie
-%additive $D$, il se prolonge de manière unique en un foncteur additif
-%$$\tilde F:\ \Add(D)\rightarrow A$$ défini par $\tilde F(\oplus [i])=\oplus F_i$ avec les règles évidentes de
-%fonctorialité.}.
-
 \subsubsection{}\etiquette[2.3.2]{Vbis.subsubsec2.3.2}
 Soient $A$ une catégorie abélienne et $K^{\bigdot\bigdot}$ un complexe
 double que nous considérons comme un objet de $C^{+}(C^+(A))$, le
@@ -1199,8 +1163,7 @@ foncteur additif $$\varepsilon_{Z^{\bigdot} \ast}:\ \Mod(\Ysheaf{\Gamma}(S
 \times D), \mathcal{O}_S)\rightarrow C^{+}(S, \mathcal{O}_S),$$ qui est
 visiblement exact}.
 
-On définit ainsi un foncteur triangulé\nde{$K^+$ désigne la catégorie des
-complexes bornés inférieurement à homotopie près.}:
+On définit ainsi un foncteur triangulé:
 \begin{equation*}
 K^{+}(\varepsilon_{Z^{\bigdot}\ast}) : K^+(\Ysheaf{\Gamma}(S \times D),
 \mathcal{O}_S) \to K^+ (C^+(S, \mathcal{O}_S)){\quoi}.\tag{2.3.3.1}
@@ -1217,9 +1180,7 @@ donc un foncteur\pageoriginale triangulé :
 \sisi{\RR^+}{R} \varepsilon_{Z^{\bigdot} \ast} : D^+(\Ysheaf{\Gamma}(S \times D),
 \mathcal{O}_S) \to D^{+}(S, \mathcal{O}_S)\tag{2.3.3.2}
 \end{equation*}\etiquette[2.3.3.2]{Vbis.eq2.3.3.2}
-vérifiant la relation\nde{Autrement dit, $\varepsilon_{Z^{\bigdot} \ast}$ se
-dérive trivialement en $F^\bigdot\rightsquigarrow \varepsilon_{Z^{\bigdot}
-\ast}(F^\bigdot)$.} $Q\circ (\quad)_s \circ K^+ (\varepsilon_{Z^{\bigdot}
+vérifiant la relation $Q\circ (\quad)_s \circ K^+ (\varepsilon_{Z^{\bigdot}
 \ast}) = \sisi{\RR^{+}}{R} \varepsilon_{Z^{\bigdot}\ast} \circ Q$
 \footnote{Pour toute catégorie
   abélienne $A$, la lettre $Q$ désigne le foncteur canonique $K^{+}(A)
@@ -1383,11 +1344,7 @@ Dans $\Add(\Delta)$, on pose $Z^n = [n]$ et on définit $d^n : Z^n
 d^n = \sum_{i = 0}^{n + 1} (-1)^i \partial^i \tag{2.3.9.1}
 \end{equation*}\etiquette[2.3.9.1]{Vbis.eq2.3.9.1}
 où $\partial^i :[n] \to [n + 1]$ est la $i$-ème face [\cf \cite{SGA4-05bis:3} II 2]. On
-prend pour $t : Z^{\circ} \to \ZZ$ l'augmentation naturelle évidente\nde{De
-façon explicite, si $F$ est un complexe simplicial de différentielle
-$\text{d}_F$, $\varepsilon_{Z^{\bigdot}*}(F)$ est le complexe simple associé
-au complexe double $F^j(i)$ de différentielle horizontale simpliciale
-$\text{d}^i$ et verticale $\text{d}^j_F$.}.
+prend pour $t : Z^{\circ} \to \ZZ$ l'augmentation naturelle évidente.
 
 La condition de (\hyperref[Vbis.subsubsec2.3.4]{2.3.4}) est trivialement vérifiée. La condition de
 (\hyperref[Vbis.prop2.3.5]{2.3.5}) résulte de (\cite{SGA4-05bis:5} I (3.7.4)).
@@ -1439,9 +1396,7 @@ foncteur fibrant et cofibrant: $\Ysheaf{\Mod}(\mathcal{E}^{\circ},
 Nous dirons qu'un morphisme $f : T \to S$ dans $B$ est \emph{plat}
 (relativement à $(\mathcal{E}, \mathcal{O})$) si $f_{\ast} :
 \Mod(\mathcal{E}^{\circ}_S, \mathcal{O}_S) \to
-\Mod(\mathcal{E}^{\circ}_T, \mathcal{O}_T)$ est un foncteur exact\nde{
-Cette notation peut prêter à confusion : on devrait sans doute écrire $(f^\circ)_\star$ qui coïncide formellement avec $(f^\star)^\circ$ où $f^\star$ est le foncteur fibrant associé à $\Ee\rightarrow B$. Par exemple, dans le cas de la catégorie des faisceaux sur les espaces topologiques fibrée sur la catégorie des espaces topologiques (cf. \hyperref[Vbis.subsec4.1]{4.1}), on a $(f^\circ)_\star(S,F)=(T,f^{-1}F)=(f^\star)^\circ(S,F)$ où $f:\ T\rightarrow S$ est une application continue d'espaces topologiques, $F$ un faisceau sur $S$ et $f^{-1}$ est l'image inverse usuelle. On reconnaît alors les conditions usuelles de platitude.
-}.
+\Mod(\mathcal{E}^{\circ}_T, \mathcal{O}_T)$ est un foncteur exact.
 \end{enonce*}
 
 \subsubsection{}\etiquette[2.4.1]{Vbis.subsubsec2.4.1}
@@ -1462,7 +1417,7 @@ objets $X^{\bigdot}$ tels que $H^n(X^{\bigdot}) \in G_S$ pour tout $n$.
 \paragraph{}\etiquette[2.4.1.1]{Vbis.par2.4.1.1}
 \emph{Pour tout morphisme $h : T \to S$ dans $B$, le foncteur
 $\sisi{\RR^+(h^{\ast})}{Rh^{\ast}} : D^+ (T) \to D^+(S)$ est tel que
-$\sisi{\RR^+(h^{\ast})}{Rh^{\ast}}(F) \in D^{+}_{G_S}(S)$ si $F \in G_T$}\nde{Comme précédemment, il serait plus correct de noter $R(h^\circ)^{\ast}=R(h_\ast)^\circ$ plutÃ´t que $Rh^\ast$, ce qui rendrait les notations plus conformes à l'intuition géométrique usuelle. On aurait aussi pu bien prendre les foncteurs fibrants et cofibrants par rapport à $\Mod(\mathcal{E},\mathcal{O})\rightarrow B$ et non aux catégories opposées. Mais les fibres auraient été seulement des duaux de topos.}.
+$\sisi{\RR^+(h^{\ast})}{Rh^{\ast}}(F) \in D^{+}_{G_S}(S)$ si $F \in G_T$}.
 
 D'après [\cite{SGA4-05bis:7} (I. (7.3). (ii))], cette condition entraîne que
 $\sisi{\RR^+(h^{\ast})}{Rh^{\ast}} (D^{+}_{G_T} (T)) \subset D^+_{G_S}(S)$.
@@ -2093,7 +2048,7 @@ En vertu de l'isomorphisme canonique
 \Hom((I \times D)^{\circ}, B/S) \xrightarrow{\sim} \Hom(I^{0},
 \Hom (D^0, B/S))\tag{3.1.1.2}
 \end{equation*}\etiquette[3.1.1.2]{Vbis.eq3.1.1.2}
-les données de (\hyperref[Vbis.prop3.1.1]{3.1.1}) définissent une augmentation plate\nde{Explicitement, on a $(XfX')_{(0,i)}=X_0,\ (XfX')_{(1,j)}=X'_j$ et à $\alpha\in\Hom_D(i,j)=\Hom((0,i),(0,j))$ est associée $\alpha\circ f_i:(XfX')_{(0,i)}\rightarrow (XfX')_{(1,j)}$, les endomorphismes de $(\varepsilon,i),\ \varepsilon=0,1$ agissant de façon évidente.}
+les données de (\hyperref[Vbis.prop3.1.1]{3.1.1}) définissent une augmentation plate
 \begin{equation*}
 X f X'\xrightarrow{ufu'} C^{I \times D}_S{\quoi}.\tag{3.1.1.3}
 \end{equation*}\etiquette[3.1.1.3]{Vbis.eq3.1.1.3}
@@ -2330,7 +2285,7 @@ un diagramme commutatif dans $B$ et soit $F$ un objet de
 $\Mod(\mathcal{E}^0_Y, \mathcal{O}_{Y})$: il existe un morphisme et un seul
 $$\varphi(F) : g_{\ast}(f^{\ast}(F)) \to f'^\ast(g'_{\ast}(F))$$ tel que le
 diagramme suivant (dans $\Ysheaf{\Mod}(\mathcal{E}^0, \mathcal{O})$), soit
-commutatif\nde{Comme plus haut, il faut regarder le diagramme commutatif dans $B^\circ$ et utiliser la structure fibrée et cofibrée de $\Mod(\mathcal{E}^\circ,\mathcal{O})\rightarrow B^\circ$ ce qui explique l'allure inhabituelle du morphisme de changement de base. On a écrit sous les flèches (d'adjonction) du diagramme suivant leurs images dans $B^\circ$} :
+commutatif :
 \[\vcenter{
 \xymatrix@R=1.85cm@C=1.75cm{
                       & f^{\ast}(F) \ar[r]^{f^\circ} \ar[ld]_{g^\circ}& F\ar[d]^{g'^\circ} \\
@@ -2341,8 +2296,7 @@ g_{\ast}(f^{\ast}(F))  \ar[rd]_{\Id}&             & g'_{\ast}(F)\\
 
 Si\pageoriginale l'on suppose maintenant que toutes les flèches de
 \eqhyperref[Vbis.eq3.2.2.1]{3.2.2.1} sont plates, on définit de la même manière un
-morphisme, dit de \emph{changement de base}\nde{Là encore, il serait plus correct de noter $f^\circ$, $g^\circ$, $f'^\circ$, $g'\circ$ au lieu de $f$, $g$, $f'$, $g'$. En regardant la structure fibrante de cofibrante non opposée, $\xi_G$  devient $$g_{G}^\ast \circ  {R}_G f_{\ast}
-\longrightarrow  {R}_G {f'}_{\ast} \circ {g'}_G^{\ast}.$$}
+morphisme, dit de \emph{changement de base}
 \begin{equation*}
 \xi_G : g_{G\ast} \circ  \sisi{\RR^+}{R}_G f^{\ast}
 \longrightarrow  \sisi{\RR^+}{R}_G {f'}^{\ast} \circ
@@ -2384,7 +2338,7 @@ h^{\ast} \circ \sisi{\RR^+}{R} \bar{u}_{\ast} \mbox{ et }
 (\bar{u}^{\ast}) \circ  h_{c\ast}
 $$
 un morphisme $\ch^{f, h}_G(K^{\bigdot})$, fonctoriel en $K^{\bigdot}$, tel
-que le diagramme suivant soit commutatif\nde{On a supprimé dans les foncteurs dérivés la mention à la catégorie épaisse $G$ pour des raisons de lisibilité. On retrouve les mêmes dérivations inhabituelles $h_{c\ast}$ dues au choix de la structure cofibrée.}:
+que le diagramme suivant soit commutatif:
 \[\vcenter{
 \xymatrix@C=1cm@R=2.25cm{
 {}_{}h_{c\ast} \circ
@@ -2524,7 +2478,7 @@ $G$ nous renvoyons à \cite{SGA4-05bis:4}.
 \item Au moyen d'une section $s$ de $f$ on compare les objets
   semi-simpliciaux augmentés vers $S : [X |_f S]$ et $[S|_{\id} S]$;
   grâce à (\hyperref[Vbis.lem3.0.2.4]{3.0.2.4}) on obtient une équivalence pour la $G$-$1$-descente
-  cohomologique\nde{On remarque pour cela que $[X |_f S]$ et $[S|_{\id} S]$ sont simplement les cosquelettes d'ordre $0$ de $f$ et $\id$ respectivement de sorte que $s$ et $f$ induisent des isomorphismes inverses en cohomologie grâce à~\hyperref[Vbis.prop3.1.1]{3.1.1}.}
+  cohomologique
 
 \item Résulte de (\hyperref[Vbis.prop3.2.1]{3.2.1}).
 
@@ -2721,7 +2675,7 @@ Les noyaux respectifs sont $\Pi X$ et $\Pi {\tilde X}$, ce qui
 traite ce cas. Sinon, on a $i<n+1$ et $X_i\rightarrow {\tilde X}_i$ est un
 isomorphisme, de sorte que le diagramme est cartésien aussi dans
 ce cas (tester une égalité dans $X_i$ ou ${\tilde X}_i$
-revient au même)\nde{La preuve du lemme~\hyperref[Vbis.lem3.3.3.3]{3.3.3.3} a été légèrement réécrite} .
+revient au même) .
 
 
 Utilisant alors (\hyperref[Vbis.prop3.3.1]{3.3.1}) on voit que $\alpha_\iota$ est
@@ -2856,7 +2810,7 @@ Alors, l'application canonique \emph{(XII 4.2)} ou \emph{\eqhyperref[Vbis.eq3.2.
 $$
 g^{\ast} R^i f_{\ast} F \xrightarrow{\sim} R^i f'_{\ast} {g'}^{\ast}F
 $$
-est un isomorphisme\nde{Contrairement à ce qui précède, il s'agit ici des dérivés des foncteurs usuels et non pas ceux de la structure de catégorie fibrée $G^\circ\rightarrow\Top^\circ$.}.
+est un isomorphisme.
 \end{enonce*}
 
 Ce théorème équivaut au corollaire suivant (le corollaire s'obtient en
@@ -2924,7 +2878,7 @@ $V_{ij}$ avec $K_i \subset V_{ij} \subset U_i$ et $V_{ij} \cap V_{ji}
   $U'_i \cap U'_j$. Les $s_i$ se recollent\pageoriginale donc sur
   le voisinage
   de $K$ réunion des $U'_i$, et \eqhyperref[Vbis.eq4.1.3.1]{4.1.3.1} est surjectif (donc
-  bijectif) pour $i = 0$\nde{On ne confondra pas les deux sens du symbole $i$.}.
+  bijectif) pour $i = 0$.
 
 \begin{enonce*}{Lemme 4.1.5}\etiquette[4.1.5]{Vbis.lem4.1.5}
 Si $F$ est flasque, le faisceau $F | K$ sur $K$ est mou.
@@ -2937,12 +2891,10 @@ flasque, elle se prolonge à $X$, et a fortiori à $K$.
 Prouvons (\hyperref[Vbis.lem4.1.3]{4.1.3}). Soit $F^{\ast}$ une résolution
 flasque de $F$. On a
 \begin{eqnarray*}
-\varinjlim H^i (U, F) &\stackrel{\ndemark}{=}& \varinjlim H^i (\Gamma(U, F^{\ast})) = H^i\varinjlim \Gamma(U,F^{\ast})
-\stackrel{\ndemark}{=} H^i \Gamma (K, F^{\ast})\\
+\varinjlim H^i (U, F) &\stackrel{}{=}& \varinjlim H^i (\Gamma(U, F^{\ast})) = H^i\varinjlim \Gamma(U,F^{\ast})
+\stackrel{}{=} H^i \Gamma (K, F^{\ast})\\
 & \stackrel{\text{(4.1.5)}}{=} & H^i (K, F){\quoi}.
 \end{eqnarray*}
-\addtocounter{cnote}{-1}\ndetext{$H^i (\Gamma(U, F^{\ast}))$ désigne ici le $i$-ième groupe de cohomologie du complexe $\Gamma(U,F^\ast)$.}\addtocounter{cnote}{1}
-\ndetext{D'après (4.1.3) appliqué à $\Gamma=H^0$}
 \begin{enonce*}{Corollaire 4.1.6}\etiquette[4.1.6]{Vbis.cor4.1.6}
 Soit $f : X \to Y$ un morphisme propre et surjectif d'espaces
 topologiques. Alors, $f$ est de $G$-$1$-descente cohomologique.
