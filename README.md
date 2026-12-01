@@ -29,6 +29,7 @@ SGA 4 : les trois formes viennent de la complétion du 29 novembre 2026 (version
 ## Contenu
 
 - [`raw/pro_returns/`](raw/pro_returns/) : chaque construction des livres de lecture telle qu’elle a été livrée, avec ses enregistrements (SGA 4, SGA 4½, SGA 5, SGA 6, SGA 7) ; [`raw/pdf_check_20261114/`](raw/pdf_check_20261114/) : la vérification des PDF et les corrections de composition de la publication du 14 novembre 2026.
+- [`volumes/lecture/`](volumes/lecture/README.md) : le LaTeX des textes de lecture de SGA 4½, SGA 5, SGA 6 et SGA 7 (14 novembre 2026), le texte le plus récent de ces volumes.
 - [`volumes/`](volumes/) : les textes de référence de SGA 4, SGA 5, SGA 6, SGA 7 I et SGA 7 II, chacun en deux couches (voir ci-dessous), et la composition LaTeX de SGA 4½ par Daniel Miller (`volumes/sga4_5/`). Pour SGA 1, SGA 2 et SGA 3, dont le texte français est publié ailleurs, `volumes/sga1/`, `volumes/sga2/` et `volumes/sga3/` renvoient à ces éditions.
 - [`records/`](records/) : par volume, les journaux de corrections, les registres des coquilles de l’imprimé, les rejeux, les rapports des vérificateurs et leurs consignes.
 - [`method/`](method/) : la méthode de la vérification (`METHODOLOGY.md`, en anglais), la consigne des vérificateurs, les questions réglées pour tout un volume (`GLOBAL_ISSUES_SGA.md`) et les scripts.
