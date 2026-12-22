@@ -3,11 +3,9 @@
 Every printed page of SGA 4 that has TeX, 1,557 pages, checked against the scans by two models. Where both give the
 same fix, it is applied to the SGA 4 working copy; everything else is listed for an in-app check (not run here).
 
-The method, as agreed with the user: the API pair of the comparison (`../SGA4_API_COMPARISON_20261110.md`) on every
-page, then an in-app check of the pages where the two disagree or flag a doubt (user, 11 Nov about 00:50 UTC: "Your
-middle ground's probably smart ... API plus checking disagreement"; user, 11 Nov: "the most efficient way to do the fix
-[of] SGA 4 would be over the API first pass ... any disagreements that come from that, or any uncertainties, would be
-additionally checked").
+The method: the API pair of the comparison (`../SGA4_API_COMPARISON_20261110.md`) on every page, then a check of the pages where the two disagree or
+flag a doubt. That second check was done on 29 November 2026, by GPT-6.0 Astra (OpenAI), ChatGPT Pro mode; its records are in sga-en,
+`raw/pro_returns/SGA4_COMPLETION_20261129/`.
 
 ## Models and efforts
 
@@ -16,9 +14,6 @@ additionally checked").
   comparison's largest Opus answer was 6,105 tokens; an answer cut at the cap would be sent again with 128,000).
 - **GPT-6.1 Sol** (`gpt-6.1-sol`), reasoning effort **max**, OpenAI **Responses API, Flex tier**, background mode, Flex
   price $1 / $5 per million. Output cap 128,000 tokens, as in the comparison.
-
-Keys: Anthropic account B (`Untitled 1939.md`, through `claude_tools\run_with_note_key.py`, Message Batches only);
-OpenAI through `enriques_api_pilot_20261106\enr_pilot.py` (Flex only). Neither key is printed or stored here.
 
 **Outcome** (final, 11 Nov 2026, 19:00 UTC): all 1,557 pages checked by both models; 898 agreed fixes applied to
 `sga4/diplomatic` and 774 of them replayed on `sga4/current`; 443 pages listed for the in-app check
@@ -29,7 +24,7 @@ decision.
 ## Source of record (checked 11 Nov 2026, 10:00-10:40 UTC)
 
 - **What the comparison checked**: `sga4/diplomatic/<NN>/<NN>.tex` of Codex's French SGA corpus,
-  `C:\Users\user\Documents\interlanguage_parts\03_projects\language_management\english_germanic\03_working_translations\sga_french_canonical_corpus_20260804_r1\sga4\diplomatic`.
+  `Documents\interlanguage_parts\03_projects\language_management\english_germanic\03_working_translations\sga_french_canonical_corpus_20260804_r1\sga4\diplomatic`.
   The six files' SHA-256 in `../run_4/PREP_MANIFEST.json` equal the corpus files today (01 `1955F5FD…`, 04
   `3E47DAA9…`, 05 `6BAF0AF1…`, 08 `3CCEA04A…`, 10 `8895C178…`, 17 `54200E1C…`).
 - **What it is**: Fabrice Orgogozo's French LaTeX edition of SGA 4, Tomes 1-3
@@ -59,12 +54,12 @@ decision.
 ## Scans
 
 As in the comparison (`../run_4/BATCHES.json`), 300 dpi bitonal:
-- Tome 1 (LNM 269, Exp. I-IV): `C:\Users\user\Documents\sga4_scans_20261110\rochester_artin-SGA4-1.pdf` (byte-identical
-  to `Downloads\artin-SGA4-1.pdf`, the copy the user found next to Tome 2);
-- Tome 2 (LNM 270, Exp. V-VIII): `C:\Users\user\Downloads\artin-SGA4-2.pdf`;
-- Tome 3 (LNM 305, Exp. IX-XIX): `C:\Users\user\Documents\Papors\OS\Théorie des topos et cohomologie étale des schemas  [SGA 4] ( etc.).pdf`
+- Tome 1 (LNM 269, Exp. I-IV): `Documents\sga4_scans_20261110\rochester_artin-SGA4-1.pdf` (byte-identical
+  to `Downloads\artin-SGA4-1.pdf`);
+- Tome 2 (LNM 270, Exp. V-VIII): `Downloads\artin-SGA4-2.pdf`;
+- Tome 3 (LNM 305, Exp. IX-XIX): `Documents\Papors\OS\Théorie des topos et cohomologie étale des schemas  [SGA 4] ( etc.).pdf`
   (JBIG2 text layer), with Springer's lossless scan of Exposés XVII-XVIII as second witness,
-  `C:\Users\user\Downloads\Number4.pdf` (336 pages of the pass have witness strips).
+  `Downloads\Number4.pdf` (336 pages of the pass have witness strips).
 
 ## Pages (`build_pages.py`, `PAGES.json`)
 
@@ -109,7 +104,7 @@ commented-out printed passage.
   sga4_full_pass.py prompt KEY` prints any batch's prompt; for batch V 41-45 it differs from
   `../run_4/api_compare/prompts/api_prompt_041_045.txt` only in those two places.
 - **Money**: one Anthropic batch at a time, each with a worst case (input estimate at 2,000 tokens per image, plus
-  requests × output cap) under 45 % of the credit assumed left (start: $90 for account B); request bodies under
+  requests × output cap) under 45 % of the credit assumed left; request bodies under
   190 MB. OpenAI: the pilot (8 requests) and one group of 50, each sent together and awaited together; then, because
   one slow Flex request held up a whole group for half an hour, a rolling set of at most 40 requests in flight
   (`run-sol-window`), the worst case of those in flight under 45 % of the credit assumed left ($120 assumed), logged
@@ -125,7 +120,7 @@ commented-out printed passage.
   metadata only), and all eight were answered at the first try within 16 minutes. Whether the key or the hour made the
   difference is not known. Stop if a model passes 1.5 × its expected total (Opus $45, Sol $43). Every
   batch and chunk: `RUNS.jsonl` and a row `sga4-pass-<model>-NN` in
-  `C:\Users\user\Documents\compute_cost_ledger\LEDGER.jsonl`.
+  `Documents\compute_cost_ledger\LEDGER.jsonl`.
 - **Answers**: `answers/<opus|sol>/<KEY>.json` (findings), `_coordinator.md`, `_raw.txt` (Sol also `_response.json`).
 
 ## Merge (`merge_pass.py`) and application (`apply_pass.py`)
@@ -214,9 +209,6 @@ from the pristine texts after the last answers came in (19:00 UTC), so they hold
    citation (II pp. 238, 247; IV pp. 327, 405, 427; V p. 34; XII p. 89; XVII p. 388; XVIII pp. 498, 501, 518, 537).
 7. **The corrected layer**: 56 replays by hand (`../REPLAY_MANUAL_4.json`, status "by hand"); 68 fixes the corrected
    layer already had (status "already there", nothing to do).
-8. **Credit**: Anthropic account B was assumed to hold $90 at the start; this pass billed $44.66 there, so about $45
-   should be left (check the Console). OpenAI: $47.14 for Sol in this pass, 10 % over the $43 expected and under the
-   stop line ($64.50), from the $200 balance shared with the Dérivateurs translation.
 
 ## Files
 
@@ -244,3 +236,6 @@ from the pristine texts after the last answers came in (19:00 UTC), so they hold
   "nothing reported here"). The page's TeX and strips as the models saw them: `batches/<KEY>/page_FFF.tex`,
   `strips/t<tome>/pFFF_s1..4.png` (`_w1..4` for the witness). The fixes applied on the page are in
   `../FIXLOG_4.jsonl`, so the check starts from the current working copy.
+
+(22 December 2026: `MERGED.json`, `PAGES_FOR_APP_CHECK.json` and six of the answers are no longer kept here, because they quoted editorial notes or
+passages that the LaTeX edition had added to the text.)
