@@ -12,7 +12,7 @@ décembre 2026 (publication [v2026-12-22-sga4half](https://github.com/KokunoYume
 
 | Volume | Fichier | SHA-256 |
 |---|---|---|
-| SGA 4½ | [05_SGA4HALF_FR_texte_de_lecture.tex](05_SGA4HALF_FR_texte_de_lecture.tex) | `c4080e3a2fe359c1a27125f3591c06d0b3af2184d43789a2a6116137e4007cdc` |
+| SGA 4½ | [05_SGA4HALF_FR_texte_de_lecture.tex](05_SGA4HALF_FR_texte_de_lecture.tex) | `93dca677fe16ef10583eaf91d21b538eda29bdd80e4708f33976d27f72b135aa` |
 | SGA 5 | [06_SGA5_FR_texte_de_lecture.tex](06_SGA5_FR_texte_de_lecture.tex) | `756bc3a8ecd7578117710fb0def63b127da84ca158c7c65ef9afe1dca74535fd` |
 | SGA 6 | [07_SGA6_FR_texte_de_lecture.tex](07_SGA6_FR_texte_de_lecture.tex) | `90dfa03d27bd0c99c5a6b36ea60fdca5b1395778482aecf7be158c9609715fd6` |
 | SGA 7 I et II | [08_SGA7_FR_texte_de_lecture.tex](08_SGA7_FR_texte_de_lecture.tex) | `d461962d71490a88bedef311e1e02aee654a005b1ff0494491ebce36b8669566` |
