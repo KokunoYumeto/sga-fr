@@ -11,5 +11,5 @@ porter et où.
 
 ## SGA 4 : rien en attente
 
-Les six coquilles de XII 6.5 (tome 3, p. 103 à 105) et l'hypothèse omise en XVI 2.2 (p. 214) sont corrigées, avec leur entrée dans l'apparat, dans
-la version du 22 décembre 2026.
+Les six coquilles de XII 6.5 (tome 3, p. 103 à 105) et l'hypothèse omise en XVI 2.2 (p. 214) sont corrigées, avec leur entrée dans la liste, dans
+les livres du 23 décembre 2026.
