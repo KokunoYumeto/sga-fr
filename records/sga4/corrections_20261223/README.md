@@ -3,12 +3,12 @@
 Deux tableaux (UTF-8, une ligne par entrée, colonnes séparées par des tabulations) accompagnent les livres de la publication
 [v2026-12-22-sga4](https://github.com/KokunoYumeto/sga-fr/releases/tag/v2026-12-22-sga4).
 
-- [`CORRECTIONS.tsv`](CORRECTIONS.tsv) : les 2 499 entrées de la liste placée à la fin de `04_SGA4_FR_corrige_apparat.pdf`. Pour chacune : son numéro, les
+- [`CORRECTIONS.tsv`](CORRECTIONS.tsv) : les 2 613 entrées de la liste placée à la fin de `04_SGA4_FR_corrige_apparat.pdf`. Pour chacune : son numéro, les
   autres numéros sous lesquels le même changement avait été relevé, l'exposé, le tome et la page, la leçon de l'imprimé, la leçon corrigée, la mention
-  de l'édition Orgogozo quand la correction en vient, et la raison en français, en anglais et en espagnol. L'édition anglaise donne à la même
-  correction le même numéro.
-- [`RELEVES_ANTERIEURS.tsv`](RELEVES_ANTERIEURS.tsv) : les 4 127 relevés numérotés des livres du 22 décembre et ce qu'ils sont devenus. 2 431 sont dans
-  la liste ; 337 y sont réunis à une autre entrée ; 1 359 n'y ont plus d'entrée, parce que les deux textes y portent maintenant la même leçon.
+  de l'édition Orgogozo quand la correction en vient, et la raison en français, en anglais et en espagnol. Les éditions anglaise et
+  espagnole donnent à la même correction le même numéro.
+- [`RELEVES_ANTERIEURS.tsv`](RELEVES_ANTERIEURS.tsv) : les 4 127 relevés numérotés des livres du 22 décembre et ce qu'ils sont devenus. 2 429 sont dans
+  la liste ; 340 y sont réunis à une autre entrée ; 1 358 n'y ont plus d'entrée, parce que les deux textes y portent maintenant la même leçon.
 
 Les corrections viennent de quatre examens, que le début du numéro distingue : `FRV` (différences entre les deux textes, dont celles de l'édition LaTeX de
 Fabrice Orgogozo), `OM-SOL` et `OM-OPUS` (erreurs signalées par un seul des deux modèles lors de la comparaison avec les images du 11 novembre 2026),
