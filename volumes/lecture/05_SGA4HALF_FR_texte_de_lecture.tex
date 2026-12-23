@@ -440,7 +440,7 @@ J.-F. Boutot, A. Grothendieck, L. Illusie et J.-L. Verdier
 \vspace{0.7cm}
 Lecture Notes in Mathematics 569, Springer, 1977\\[0.4em]
 Édition vérifiée sur l'imprimé\\
-22 décembre 2026
+23 décembre 2026
 \end{titlepage}
 
 \chapter*{Sources, crédits et droits}
@@ -467,8 +467,9 @@ raisonnement max, 12 novembre 2026)~; seconde vérification, décisions, passage
 restitués à partir de l'imprimé et construction des livres par GPT-6 Astra (OpenAI,
 mode Pro de ChatGPT, 13 novembre 2026)~; numéros des énoncés remis dans la forme de
 l'imprimé par Claude Opus 5.5 (Anthropic, effort max, 1\textsuperscript{er} décembre
-2026)~; révision des pages liminaires et des crédits et seize corrections de plus par Claude Opus
-5.6 (Anthropic, effort max, 22 décembre 2026). Aucun lecteur humain n'a relu l'ensemble.
+2026)~; révision des pages liminaires et des crédits, seize corrections de plus et seconde comparaison
+de chaque leçon de l'apparat avec l'imprimé par Claude Opus 5.6 (Anthropic, effort max, 22 et 23
+décembre 2026). Aucun lecteur humain n'a relu l'ensemble.
 
 \medskip
 Les droits sur l'œuvre originale appartiennent à son auteur, à ses représentants ou à ses ayants
@@ -2107,7 +2108,7 @@ commutatif à lignes exactes:
 Le lemme résulte du diagramme commutatif que l'on en déduit en passant 
 à la cohomologie:
 \[\xymatrix{
-  \h^1\left(G,\var[FR-0015]{(\bar K\otimes_K K')^*/\bar k^*}{(\bar K\otimes_K K')^*/\bar K^*}{S45-SOL-0103}\right) \ar[r] \ar[d] 
+  \h^1\left(G,(\bar K\otimes_K K')^*/\bar K^*\right) \ar[r] \ar[d] 
     & \h^2(G,\bar K^*) \ar[r] \ar@{=}[d]
     & \h^2\left(G,(\bar K\otimes_K K')^*\right) \\
   \h^1\left(G,\pgl(n,\bar K)\right) \ar[r]^-{\Delta_n} 
@@ -4202,7 +4203,7 @@ Poincaré, il faut tout d'abord définir le morphisme trace
   \tr : \h_c^{2N}\left(X,\dZ/n(N)\right) \to \dZ/n\text{.}
 \]
 La définition est un dévissage pénible à partir du cas des courbes 
-\PrintCite{SGA~4 XVIII \S 2}{\cite[XVIII \S 2]{sga4}}. On a alors 
+(\PrintCite{SGA~4 XVIII \S 2}{\cite[XVIII \S 2]{sga4}}). On a alors 
 
 
 
@@ -4599,7 +4600,7 @@ ci-dessous.
 \begin{definition_}\label{II:2-1}
 Soit $X$ un schéma noethérien. Un $\dZ_\ell$-faisceau $\sF$ sur $X$ est un 
 système projectif de faisceaux $\sF_n$ ($n\geqslant 0$), avec $\sF_n$ un 
-faisceau de $\dZ/\ell^{n+1}$-\var[FR-0037]{modules constructibles}{modules constructible}{S45-SOL-0286} \PrintCite{SGA~4 IX.2}{\cite[IX.2]{sga4}}, et tel que 
+faisceau de $\dZ/\ell^{n+1}$-\var[FR-0037]{modules constructibles}{modules constructible}{S45-SOL-0286} (\PrintCite{SGA~4 IX \S 2}{\cite[IX.2]{sga4}}), et tel que 
 le morphisme de transition $\sF_n\to\sF_{n-1}$ se factorise par un isomorphisme 
 \[
   \sF_n\otimes_{\dZ/\ell^{n+1}} \dZ/\ell^n \iso \sF_{n-1}\text{.}
@@ -4665,7 +4666,7 @@ $\gr_\ell\sF=\bigoplus \gr_\ell^n\sF$. C'est un faisceau de modules sur
 l'anneau noethérien $\gr_\ell\dZ\sim\dZ/\ell[t]$, gradué de $\dZ$ pour la 
 filtration $\ell$-adique. C'est un quotient de 
 $\gr_\ell^0\sF \otimes_{\dZ/\ell} \dZ/\ell[t]$, donc un faisceau de 
-$\gr_\ell\dZ$-modules constructible \PrintCite{SGA~4 IX.2}{\cite[IX.2]{sga4}}. et il existe une partition 
+$\gr_\ell\dZ$-modules constructible (\PrintCite{SGA~4 IX \S 2}{\cite[IX.2]{sga4}}), et il existe une partition 
 finie de $X$ en parties localement fermées $X_i$, telle que 
 $\gr_\ell \sF|X_i$ soit localement constant. Chacun des faisceaux 
 $\gr_\ell^n\sF|X_i$ est alors localement constant ainsi que les $\sF_m|X_i$, 
@@ -4954,7 +4955,7 @@ disposer de la suite spectrale de Leray et du théorème de changement de
 base pour les images directes supérieures $\eR^q f_!$), il est facile de 
 ramener la preuve de (\ref{II:3-1}, \ref{II:3-2}), au cas où $X_0$ est 
 une courbe lisse et où $\sF_0$ est lisse. Ceci est clairement expliqué 
-dans \PrintCite{[2, \S 5]}{\cite[\S 5]{gr95}} (pour \ref{II:3-1}; \ref{II:3-2} se traite de même). 
+dans \PrintCite{[2] \S 5}{\cite[\S 5]{gr95}} (pour \ref{II:3-1}; \ref{II:3-2} se traite de même). 
 
 
 
@@ -5258,7 +5259,7 @@ constructible et $v u$ un épimorphisme.
 
 Le faisceau $\sA$ est quotient d'une somme de faisceaux de la forme 
 $\varphi_! \Lambda$, pour $\varphi:U\to X$ étale. Puisque $\sB$ est noethérien 
-(\PrintCite{SGA~4 IX.2.10}{\cite[IX.2.10]{sga4}}), une somme finie de ceux-ci s'envoie déjà sur $\sB$, 
+(\PrintCite{SGA~4 IX 2.10}{\cite[IX.2.10]{sga4}}), une somme finie de ceux-ci s'envoie déjà sur $\sB$, 
 d'où le lemme. 
 
 
@@ -5373,7 +5374,7 @@ résulte de \eqref{II:eq:4-9-1} que la flèche naturelle
 est un isomorphisme. Le problème de la définition de cette flèche est 
 discuté en \ref{II:4-12}. 
 
-On peut maintenant invoquer \PrintCite{SGA~5 XV.3.3}{\cite[XV.3.3]{sga5}} (p. 31, 1-2 à la fin; ce 
+On peut maintenant invoquer \PrintCite{SGA~5 XV 3.3}{\cite[XV.3.3]{sga5}} (p. 31, 1-2 à la fin; ce 
 passage est indépendant du reste de \PrintCite{SGA~5}{\cite{sga5}}) pour réaliser chaque 
 $K_n$ par un complexe borné de $\dZ/\ell^{n+1}$-modules libres de type fini, 
 et les flèches \eqref{II:eq:4-11-1} par des \emph{isomorphismes de complexes} 
@@ -5431,7 +5432,7 @@ ethode est la suivante:
       \eR\Gamma(X,\sK)\lotimes_\Lambda \Lambda' \to \Gamma(X,\sK)\otimes_\Lambda\Lambda' \to \Gamma(X,\sK\otimes_\Lambda\Lambda') \xleftarrow\sim \eR\Gamma(X,\sK\lotimes_\Lambda\Lambda') \text{.}
     \]
   \item Il reste à montrer qu'il est possible de remplacer $\sK$ par un 
-    complexe du type voulu \PrintCite{SGA~4 XVII.4.2.10}{\cite[XVII.4.2.10]{sga4}}. On remplace d'abord $\sK$ par 
+    complexe du type voulu (\PrintCite{SGA~4 XVII 4.2.10}{\cite[XVII.4.2.10]{sga4}}). On remplace d'abord $\sK$ par 
     un complexe borné à composantes plates (\ref{II:4-6}), puis on en prend 
     une résolution flasque canonique tronquée (ceci ne modifie pas le type 
     d'homotopie des complexes fibres, et on tronque assez loin pour que 
@@ -5463,7 +5464,7 @@ qui se déduisent les uns des autres via les isomorphismes
 
 Réalisons comme en (\ref{II:4-11}) les $K_n$ et les isomorphismes 
 \eqref{II:eq:4-11-1} au niveau des complexes. Le passage déjà cité de 
-\PrintCite{SGA~5 XV.3.3}{\cite[XV.3.3]{sga5}} permet de réaliser les morphismes $F^*$ par des 
+\PrintCite{SGA~5 XV 3.3}{\cite[XV.3.3]{sga5}} permet de réaliser les morphismes $F^*$ par des 
 endomorphismes de complexes, encore notés $F^*$, qui se réduisent les uns 
 sur les autres. On note encore $F^*$ leur limite projective, et les 
 endomorphismes qui s'en déduisent. Puisque 
@@ -6345,7 +6346,7 @@ constant $\dZ/p$ en degré $0$:
   Z(X_0,t) = \prod_{x\in |X_0|} \left(1-t^{\deg(x)}\right)^{-1}
       \equiv \prod_n \det\left(1-F^* t^f,\h_c^n(X,\dZ/p)\right)^{(-1)^{n+1}} \pmod p
 \]
-avait été prouvé par N. Katz \PrintCite{SGA~7 XXII 3.1}{\cite[XXII 3.1]{sga7}}. Sa méthode, toute 
+avait été prouvé par N. Katz (\PrintCite{SGA~7 XXII 3.1}{\cite[XXII 3.1]{sga7}}). Sa méthode, toute 
 différente de celle suivie ici, part de la théorie $p$-adique de Dwork de 
 $Z(X_0,t)$. 
 
@@ -6498,7 +6499,7 @@ caractéristique $p>0$. Si $G$ est un faisceau localement constant de
 $\dZ/p$-vectoriels de rang fini, $\sG=G\otimes_{\dZ/p}\sO$ est un faisceau 
 cohérent localement libre sur $S$. On notera $\Phi$ tant l'endomorphisme 
 $f\to f^p$ de $\sO$ que son produit tensoriel avec l'identité de 
-$G$: $\Phi:\sG\to\sG$. \var[FR-0079]{La théorie d'Artin-Scheier}{La théorie d'Artin--Schreier}{S45-ASTRA-R-0013} \PrintCite{SGA~4 IX 3.5}{\cite[IX 3.5]{sga4}} 
+$G$: $\Phi:\sG\to\sG$. \var[FR-0079]{La théorie d'Artin-Scheier}{La théorie d'Artin--Schreier}{S45-ASTRA-R-0013} (\PrintCite{SGA~4 IX 3.5}{\cite[IX 3.5]{sga4}}) 
 affirme que la suite 
 \[\xymatrix{
   0 \ar[r] 
@@ -6873,7 +6874,7 @@ que
 Au second membre
 \begin{enumerate}[\indent a)]
   \item puisque $d F=0$, les dénominateurs valent 1;
-  \item pour $x\in \bar S^F\setminus S^F$, \var[FR-0092]{l'endomorphisme $u_x$ de $\sG_x$}{l'endomorphisme $u_x$ de $\bar\sG_x$}{S45-ASTRA-R-0020} 
+  \item pour $x\in \bar S^F\setminus S^F$, l'endomorphisme $u_x$ de $\bar\sG_x$ 
     est nul, donc aussi $\tr(u_x,\bar\sG_x)$;
   \item pour $x\in S^F$, \eqref{III:eq:4-4-4} fournit une contribution 
     \[
@@ -7381,7 +7382,7 @@ $|V_i|$ sous-jacents aux $V_i$, un isomorphisme canonique
 \begingroup
 \emergencystretch=2em\relax
 Pour $A$ un corps, et $X_i$ une famille finie d'espaces, la formule de 
-\var[FR-0094]{Kunneth}{K\"unneth}{S45-ASTRA-R-0040} s'écrit 
+K\"unneth s'écrit 
 $\h^*\left(\prod X_i,A\right) = \bigotimes \h^*(X_i,A)$.\par
 \endgroup 
 
@@ -7954,7 +7955,7 @@ Enfin, on notera $\cl(Y,\sK)$ la classe à support dans $Y$ telle que
 \subsubsection{}\label{IV:2-3-4}
 
 La construction de $\tr_{f,\sK}$ est parallèle à celle de 
-\var[FR-0105]{\PrintCite{SGA~4 XVII \S2}{\cite[XVII \S2]{sga4}}}{\PrintCite{SGA~4 XVIII \S2}{\cite[XVIII \S2]{sga4}}}{S45-ASTRA-R-0033}; nous n'en indiquerons que les grandes lignes.
+\PrintCite{SGA~4 XVIII \S2}{\cite[XVIII \S2]{sga4}}; nous n'en indiquerons que les grandes lignes.
 
 \paragraph{A}
 $d=0$ ($f$ quasi-fini). Soit $x$ un point géométrique de $Y$, $s$ son image 
@@ -7963,7 +7964,7 @@ de $X$ en $x$, $\sK_{(x)s} = \sK_{(x)}\lotimes_{\sO_{S,s}^h} k(s)$ son image
 réciproque sur la fibre géométrique en $s$, et 
 $n(x)=\sum (-1)^i \dim_{k(s)} \h^i(\sK_{(x)s})$. La fonction $x\mapsto n(x)$ 
 est une pondération de $f$, et on prend le morphisme trace correspondant 
-\PrintCite{SGA~4 XVII.6.2.5}{\cite[XVII.6.2.5]{sga4}}. La pondération $n(x)$, et $\tr_{f,\sK}$ sont de 
+(\PrintCite{SGA~4 XVII 6.2.5}{\cite[XVII.6.2.5]{sga4}}). La pondération $n(x)$, et $\tr_{f,\sK}$ sont de 
 formation compatible à tout changement de base. 
 
 \paragraph{B}
@@ -7981,7 +7982,7 @@ $(Y_i)_\text{red}$ dans $Y$, on a
 (cette formule résulte de la formule analogue et facile pour $\tr_{u i}$). 
 
 Ceci définit $\tr_{f,\sK}$ localement sur $Y$; on procède ensuite comme en 
-\PrintCite{SGA~4 XVIII.2.9}{\cite[XVIII.2.9]{sga4}}. 
+\PrintCite{SGA~4 XVIII 2.9}{\cite[XVIII.2.9]{sga4}}. 
 
 
 
@@ -7996,7 +7997,7 @@ $g''$.
 \end{lemma}
 
 Soient $f'=g'' i$ et $d'=d-N'$. La formule $\tr_g=\tr_{g'}\tr_{g''}$ 
-(\PrintCite{SGA~4 XVIII.2.9}{\cite[XVIII.2.9]{sga4}} Var 3) assure la commutativité de 
+(\PrintCite{SGA~4 XVIII 2.9}{\cite[XVIII.2.9]{sga4}} Var 3) assure la commutativité de 
 \[\xymatrix{
   \var[FR-0108]{\h_X^{2 c}\left(Z,\dZ/n(c)\right)}{\h_Y^{2 c}\left(X,\dZ/n(c)\right)}{S45-SOL-0603} \ar[d] \\
   \hom_{S'}\left(\eR f_!'\dZ/n(d')[2 d'],\eR g_!''\dZ/n(N'')[2 N'']\right) \ar[r] \ar[d]^-{\eR g_!'(N')} 
@@ -8103,7 +8104,7 @@ $X=X'\times_S X''$, $Y=Y'\times_S Y''$, $\sK=\sK'\lotimes_S \sK''$, on a
 $\cl(Y,\sK) = \cl(Y',\sK')\smallsmile \cl(Y'',\sK'')$ (cup-produit extérieur, 
 i.e. $\operatorname{pr}_1^\ast \cl(Y',\sK')\smallsmile \operatorname{pr}_2^\ast \cl(Y'',\sK'')$). 
 
-Des propriétés fonctorielles de $\tr_g$ \PrintCite{SGA~4 XVIII.2.12}{\cite[XVIII.2.12]{sga4}} résulte 
+Des propriétés fonctorielles de $\tr_g$ (\PrintCite{SGA~4 XVIII 2.12}{\cite[XVIII.2.12]{sga4}}) résulte 
 la commutativité de 
 \begingroup
 \footnotesize
@@ -8210,7 +8211,7 @@ $\h^{2 c}(X,\dZ/n(c))$.
 
 Soient $X$ et $Y$ des variétés algébriques propres et lisses sur un corps 
 algébriquement clos $k$, purement de dimensions $N$ et $M$. Via 
-l'isomorphisme de \var[FR-0118]{Kunneth}{K\"unneth}{S45-ASTRA-R-0041} 
+l'isomorphisme de K\"unneth 
 $\h^*(X\times Y)=\h^*(X)\otimes \h^*(Y)$, le morphisme trace 
 $\h^*(X\times Y)(M)\to \h^*(X)$ n'est autre que 
 $\h^*(X)\otimes ($le morphisme trace $\h^*(Y)(M)\to \dQ_\ell)$. Le 
@@ -9668,7 +9669,7 @@ Frobenius, le plus commode est d'utiliser le point de vue galoisien
 Frobenius $\varphi$ agit sur $\dQ_\ell(1)$ par multiplication par $q$. Les 
 valeurs propres de $F^\ast$ sur $\var[FR-0141]{\h_c^p(X,\dQ_\ell)}{\h_c^i(X,\dQ_\ell)}{S45-SOL-0696}$ sont donc les produits par 
 $q$ des valeurs propres de $F^\ast$ agissant sur $\h_c^{i-2}(Y,\dQ_\ell)$. On 
-sait que celles-ci sont des entiers algébriques \PrintCite{SGA~7 XXI 5.2.2}{\cite[XXI 5.2.2]{sga7}}; dès 
+sait que celles-ci sont des entiers algébriques (\PrintCite{SGA~7 XXI 5.2.2}{\cite[XXI 5.2.2]{sga7}}); dès 
 lors 
 
 \begin{equation*}\tag{$*$}\label{VI:eq:*}
@@ -9738,7 +9739,7 @@ $\tau(\chi\circ N_{\dF_{q^n}/\dF_q},\psi\circ \tr_{\dF_{q^n}/\dF_q})$ est
 l'unique valeur propre de $(F^\ast)^n$ sur $\h_c^1$, et \eqref{VI:eq:1-15-1} en 
 résulte. 
 
-Des exemples analogues sont donnés dans Weil \PrintCite{[7, App V, $3^\text{e}$ éd.]}{\cite[App V, $3^\text{e}$ éd.]{we74}}. 
+Des exemples analogues sont donnés dans Weil \PrintCite{[7] (App V, $3^\text{e}$ éd.)}{\cite[App V, $3^\text{e}$ éd.]{we74}}. 
 
 
 
@@ -10074,7 +10075,7 @@ valeurs propres de $F^\ast$ sur $\h_c^i(X,\sF)$ sont des entiers algébriques.
 \subsection{}\label{VI:2-2}
 
 D'autres résultats d'intégralités sont prouvés dans 
-\PrintCite{SGA~7 XXI, 5.2.2 et 5.4}{\cite[XXI, 5.2.2 et 5.4]{sga7}}: si $\dim(X_0)\leqslant n$, et que $\alpha$ est 
+\PrintCite{SGA~7 XXI (5.2.2 et 5.4)}{\cite[XXI, 5.2.2 et 5.4]{sga7}}: si $\dim(X_0)\leqslant n$, et que $\alpha$ est 
 une valeur propre de $F^\ast$ sur $\h_c^i(X,\sF)$, on a: 
 \begin{enumerate}[a)]
   \item sous les hypothèses de \ref{VI:2-1}$^\ast$, et si $i>n$, alors 
@@ -10311,7 +10312,7 @@ $\rho_H(g) = \rho_H(e)$, donc est l'identité. D'autre part, pour
 $g\in G_0(\dF_q)$, $\rho_H(g)$ est la multiplication par 
 $\var[FR-0155]{(\chi^{-1}(g)}{\chi^{-1}(g)}{S45-SOL-0748}:\text{ sur }\var[FR-0156]{\h^\bullet(G,\sF(\chi))}{\h_c^\bullet(G,\sF(\chi))}{S45-SOL-0749}$, la multiplication par 
 $(\chi^{-1}(g)-1)$ est nulle. Prenant $g$ tel que $\chi(g)\ne 1$, on obtient 
-\ref{VI:2-7*}. 
+\ref{VI:2-7*}*. 
 
 
 
@@ -11269,7 +11270,7 @@ donc
 \end{equation*}
 
 L'image réciproque $\bar\pi^{-1}(Q_0)$ est l'éclaté $\widetilde W_0$ de 
-$W_0$ en $0$; \var[FR-0197]{$T_0 V_0$ s'annule}{$T_0 v_0$ s'annule}{S45-SOL-0849} sur $\widetilde W_0$; on a donc 
+$W_0$ en $0$; $T_0 v_0$ s'annule sur $\widetilde W_0$; on a donc 
 $(T v)^\ast \sF(\psi)=E_\lambda$ \var[FR-0198]{sur $\pi^{-1}(Q_0)$}{sur $\bar\pi^{-1}(Q_0)$}{S45-SOL-0850} et, $\bar\pi$ étant un 
 fibré en droites 
 \begin{equation*}\tag{4.17.4}\label{VI:eq:4-17-4}
@@ -11282,7 +11283,7 @@ fibré en droites
 
 Si $x\in P$, $x\notin Q$, la droite \var[FR-0199]{$D=\pi^{-1}(x)$}{$D=\bar\pi^{-1}(x)$}{S45-SOL-0851} \var[FR-0200]{est envoyé}{est envoyée}{S45-SOL-0852} 
 isomorphiquement sur $\dG_a$ par $T v$; on a donc 
-(\ref{VI:2-7}*) 
+(\ref{VI:2-7*}*) 
 \PrintPage{206}
 \begin{align} \notag 
   \h_c^\bullet(D,(T v)^\ast \sF(\psi)) &= \var[FR-0318]{\h^\bullet(\dG_a,\sF(\psi)) = 0}{\h_c^\bullet(\dG_a,\sF(\psi)) = 0}{S45-OPUS-0006} && \text{et} \\
@@ -11512,7 +11513,7 @@ $\res_{F/\dQ}(\dG_m)$ par l'adhérence de Zariski du groupe
 $E_\fm\subset F^\ast$ des unités totalement positives $\equiv 1\pmod\fm$.\par
 \endgroup 
 
-D'après Serre \PrintCite{[5, II.3]}{\cite[II.3]{se68}}, si $k$ est une clôture algébrique de 
+D'après Serre \PrintCite{[5] II \S 3}{\cite[II.3]{se68}}, si $k$ est une clôture algébrique de 
 $\dQ$, et que $\fm$ est assez grand, les caractères $\prod \omega^{n_\omega}$ 
 de $\res_{F/\dQ}(\dG_m)$ de la forme $\chi_\text{alg}$ sont caractérisés 
 comme suit: il doit exister un entier $N$, le \emph{poids} de $\chi$ (ou de 
@@ -11525,7 +11526,7 @@ $\var[FR-0214]{\chi_1|F_1=(N_{F_1/\dQ})^N}{\chi_1|F_1'=(N_{F_1'/\dQ})^N}{S45-SOL
 
 Si $\chi$ est de poids $N$, pour tout idéal $\fa$ de $F$, $\chi(\fa)$ est un 
 nombre algébrique dont tous les conjugués complexes sont de valeur absolue 
-$N(\fa)^{N/2}$ \PrintCite{[5, II.3 prop.2]}{\cite[II.3 prop.2]{se68}}. 
+$N(\fa)^{N/2}$ (\PrintCite{[5] II \S 3 prop.~2}{\cite[II.3 prop.2]{se68}}). 
 
 
 
@@ -11558,8 +11559,8 @@ des $\chi(\fa)$ en toutes les places de $k$.
 Le groupe $S_\fm$ de Serre pourrait être caractérisé comme étant le 
 groupe de type multiplicatif dont le groupe des caractères (sur n'importe 
 quel corps) est le groupe des caractères de Hecke algébriques de conducteur 
-$\leqslant \fm$. (cf. \PrintCite{[5, II 2.1 et 2.2]}{\cite[II 2.1 et 2.2]{se68}}). Sa relation avec les 
-représentations $\ell$-adiques est expliquée en \PrintCite{[5, II 2.3]}{\cite[II 2.3]{se68}}. 
+$\leqslant \fm$. (cf. \PrintCite{[5] II 2.1 et 2.2}{\cite[II 2.1 et 2.2]{se68}}). Sa relation avec les 
+représentations $\ell$-adiques est expliquée en \PrintCite{[5] II 2.3}{\cite[II 2.3]{se68}}. 
 
 
 
@@ -11592,7 +11593,7 @@ Dans la fin de ce paragraphe, nous donnerons un critère pour qu'une
 représentation $\lambda$-adique provienne ainsi d'un caractère de Hecke, 
 et, au paragraphe suivant, nous l'appliquerons aux sommes de Jacobi. Nous 
 retrouverons ainsi, un peu généralisés des résultats de Weil 
-\PrintCite{[8, 9]}{\cite{we52,we74-2}}, avec la seconde partie de la démonstration de Weil 
+\PrintCite{[8] [9]}{\cite{we52,we74-2}}, avec la seconde partie de la démonstration de Weil 
 remplacée par un argument de cohomologie $\ell$-adique. 
 
 
@@ -11823,7 +11824,7 @@ algébrique de $F$ à valeurs dans $k^\ast$.
 \end{theorem_}
 
 Nous le vérifierons à l'aide de \ref{VI:5-10}. On rejoint ici la 
-démonstration de Weil \PrintCite{[8, 9]}{\cite{we52,we74-2}}, par l'usage du théorème de 
+démonstration de Weil \PrintCite{[8] [9]}{\cite{we52,we74-2}}, par l'usage du théorème de 
 Stickelberger, et je ne donnerai que quelques indications. 
 
 
@@ -12353,7 +12354,7 @@ ramifié en $\infty$. Leur produit tensoriel est donc
   \item de conducteur de Swan $1$ en $0$ et $n$ (le rang de 
     $\var[FR-0322]{\eR^q \pi_! \sF(\psi)}{\eR^q \pi_! \sF(\psi\sigma)}{S45-OPUS-0010})$ en $\infty$. 
 \end{enumerate}
-On a $'E_2^{p q} \iso ''E_2^{p q}$, et $'E_2^{p q}=0$ sauf pour $p=1$ et 
+On a $'E_2^{p q} \iso {}''E_2^{p q}$, et $'E_2^{p q}=0$ sauf pour $p=1$ et 
 $q=n-1$. La formule d'Euler-Poincaré donne enfin 
 \[
   \var[FR-0323]{\dim{'E_2^{p q}} = 1+n}{\dim{'E_2^{1,n-1}} = 1+n}{S45-OPUS-0011} \text{;} 
@@ -12377,7 +12378,7 @@ des valeurs propres $\alpha_i$ de Frobenius. Le formalisme de \PrintCite{[2]}{\c
 s'applique, puisque $\sF(\psi)$ et $\eR^{n-1} \pi_! \sF(\psi\sigma)$ 
 appartiennent à des systèmes compatibles infinis de représentations 
 $\ell$-adiques. Ceci nous ramène à des problèmes locaux, qu'on peut 
-simplifier en notant que (cf. \PrintCite{[2, 9.5]}{\cite[9.5]{de73}}) 
+simplifier en notant que (cf. \PrintCite{[2] 9.5}{\cite[9.5]{de73}}) 
 \begin{enumerate}[\indent a)]
   \item les constantes globales pour 
     $\sF(\psi)$ et $\var[FR-0324]{\tau^\ast \eR^{n-1} \pi_! \sF(\psi)}{\tau^\ast \eR^{n-1} \pi_! \sF(\psi\sigma)}{S45-OPUS-0012}$ sont aisées à 
@@ -12595,7 +12596,7 @@ $G/B$ est invariante par spécialisation, et on utilise la suite spectrale de
 Leray de $G\to G/B$ pour prouver le même résultat pour $G$. Elle s'exprime 
 commodément en terme \emph{du} tore maximal $T$ de $G$ et de l'action 
 \emph{du} \var[FR-0243]{groupe de Weil $W$}{groupe de Weyl $W$}{S45-SOL-0978} sur $T$ (pour la définition \emph{du} tore 
-maximal, cf. \PrintCite{Bourbaki, Lie VIII \S 5 Rmq~2}{\cite[VIII \S 5 Rem.2]{bo05}} ou \PrintCite{[3, p.105]}{\cite[p.105]{dl76}}). C'est 
+maximal, cf. \PrintCite{Bourbaki, Lie VIII \S 5 Rmq~2}{\cite[VIII \S 5 Rem.2]{bo05}} ou \PrintCite{[3] p.~105}{\cite[p.105]{dl76}}). C'est 
 l'algèbre extérieure de sa partie primitive, qui coïncide à un décalage 
 près avec le quotient $I(\h^\bullet(B G,\dQ_\ell))$ de la cohomologie de 
 $B G$ formé des ``éléments indécomposables,'' et 
@@ -12817,7 +12818,7 @@ corollaire.
 
 Puisque $\eR f_\ast$ est de dimension cohomologique finie, il transforme 
 complexes de tor-dimension finie (resp. $\leqslant d$) en complexes de 
-tor-dimension finie (resp. $\leqslant d$) \PrintCite{SGA~4 XVII 5.2.11}{\cite[XVII 5.2.11]{sga4}}. 
+tor-dimension finie (resp. $\leqslant d$) (\PrintCite{SGA~4 XVII 5.2.11}{\cite[XVII 5.2.11]{sga4}}). 
 \PrintCite{SGA~4 XVII 5.2.10}{\cite[XVII 5.2.10]{sga4}} et la preuve de \ref{VII:1-5} montrent alors que la 
 tor-dimension finie est stable par les $4$ opérations $\eR f_\ast$, 
 $\eR f_!$, $f^\ast$, $\eR f^!$. Une variante de celle de \ref{VII:1-6} 
@@ -13434,7 +13435,7 @@ Par passage à la limite, pour chaque $i$
 Prouvons \ref{VII:3-2} en dimension $n$. On peut supposer $X$ affine (car le 
 problème est local sur $X_s$), puis projectif sur $S$ (prendre l'adhérence 
 de $X$ dans un plongement projectif). On a alors une suite spectrale 
-\PrintCite{SGA~7 I 2.2.3}{\cite[I 2.2.3]{sga7}} (la suite spectrale de Leray pour $\bar j$, compte tenu du 
+(\PrintCite{SGA~7 I 2.2.3}{\cite[I 2.2.3]{sga7}}) (la suite spectrale de Leray pour $\bar j$, compte tenu du 
 théorème de changement de base pour le morphisme propre $X\to S$). 
 \begin{equation*}\tag{1}\label{VII:eq:3-6-1}
   E_2^{p q} = \var[FR-0257]{\h^p(X_s,\eR^i\Psi_\eta(\sF))}{\h^p(X_s,\eR^q\Psi_\eta(\sF))}{S45-SOL-1031} \Rightarrow \h^{p+q}(X_{\bar\eta},\sF) \text{.} 
@@ -13701,7 +13702,7 @@ $X_s$, et on conclut comme plus haut.
 
 Supposons que $A=\dZ/m$. On a alors une variante de la théorie 
 précédente, en prenant $K$ quelconque dans $\eD_c^b(X,A)$. Le complexe 
-$\eR a^! \dZ/m$ est de dimension injective finie \PrintCite{SGA~4 XVIII 3.1.7}{\cite[XVIII 3.1.7]{sga4}}. Ceci 
+$\eR a^! \dZ/m$ est de dimension injective finie (\PrintCite{SGA~4 XVIII 3.1.7}{\cite[XVIII 3.1.7]{sga4}}). Ceci 
 assure que $D K$ est encore dans $\eD_c^b(X,A)$. Pour prouver la bidualité 
 locale sur $S$, on utilise que $\dZ/m$ est le $\dZ/m$-module dualisant. 
 Ensuite, on procède comme ci-devant. 
@@ -13723,7 +13724,7 @@ Ensuite, on procède comme ci-devant.
 Dans cet appendice, qui reprend certaines parties de feu \PrintCite{SGA~5 II}{\cite[II]{sga5}}, et 
 une lettre de P.\ Deligne à l'auteur, nous prouvons \ref{VII:2-14} ainsi que 
 diverses généralisations et variantes des théorèmes de spécialisation 
-\PrintCite{SGA~4 XVI 2.1}{\cite[XVI 2.1]{sga4}} et (\hyperref[I]{Cohomologie étale} \ref{I:5-1-7}). 
+(\PrintCite{SGA~4 XVI 2.1}{\cite[XVI 2.1]{sga4}}) et (\hyperref[I]{Cohomologie étale} \ref{I:5-1-7}). 
 
 Les schémas et morphismes considérés seront supposés quasi-compacts et 
 quasi-séparés. Si $X$ est un schéma et $x$ un point géométrique de 
@@ -13755,7 +13756,7 @@ suivantes sont équivalentes:
     (\hyperref[I]{Cohomologie étale}, \ref{I:5-1-2}), si l'on désigne par 
     $\bar S$ le normalisé dans $k(\bar t)$ du schéma intègre 
     adhérence de $i(t)$ dans $S(s)$ (d'après 
-    \PrintCite{EGA IV, 6.15.5, 18.5.11, 18.8.16}{\cite[IV, 6.15.5, 18.5.11, 18.8.16]{ega}} $\bar S$ est donc local 
+    (\PrintCite{EGA IV 6.15.5, 18.5.11, 18.8.16}{\cite[IV, 6.15.5, 18.5.11, 18.8.16]{ega}}) $\bar S$ est donc local 
     intègre, de point fermé radiciel sur $s$), $\bar f:\bar X\to \bar Y$ 
     le morphisme déduit de $f$ par le changement de base $\bar S\to S$, 
     $f_s:X_s\to Y_s$ la fibre de $f$ en $s$, alors la flèche de changement 
@@ -13790,7 +13791,7 @@ projection canonique. \var[FR-0264]{Posons $G|X'=G'$. Le bicomplexe
 ${g_\bullet}_\ast g_\bullet^\ast G'$, de colonnes les 
 ${g_n}_\ast g_n^\ast G'$ est une résolution de $G'$}{Posons $E|X'=E'$. Le bicomplexe 
 ${g_\bullet}_\ast g_\bullet^\ast E'$, de colonnes les 
-${g_n}_\ast g_n^\ast E'$ est une résolution de $E'$}{S45-ASTRA-V-0004} \PrintCite{SGA~4 VIII 8}{\cite[VIII 8]{sga4}}. On 
+${g_n}_\ast g_n^\ast E'$ est une résolution de $E'$}{S45-ASTRA-V-0004} (\PrintCite{SGA~4 VIII 8}{\cite[VIII 8]{sga4}}). On 
 peut donc représenter $C(S',s)$ par un bicomplexe dont les colonnes 
 s'identifient aux $C(\bar S_n,s)$. D'après (iii), $C(\bar S_0,s)=C(\bar S,s)$ 
 est acyclique. D'autre part, pour $n>0$, on a $\h^i C(\bar S_n,s)=0$ pour 
@@ -13829,7 +13830,7 @@ On se ramène en effet, par dévissage, au cas où $F$ est de la forme
 $i_! M$, avec $i:S'\to S$ localement fermé, $A$ localement constant sur $S'$, 
 $M$ constructible, de tor-dimension finie, et à cohomologie localement 
 constante sur $S'$. Changeant de base de $S$ à $S'$, on est donc ramené au 
-cas où $F$ est parfait \PrintCite{SGA~6 I}{\cite[I]{sga6}}, donc finalement, par localisation et 
+cas où $F$ est parfait (\PrintCite{SGA~6 I}{\cite[I]{sga6}}), donc finalement, par localisation et 
 dévissage, au cas où $F=A$, pour lequel la conclusion est triviale. 
 
 
@@ -13858,7 +13859,7 @@ groupes non commutatifs, le lecteur se reportera à \PrintCite{SGA~1 XIII}{\cite
   \item On suppose $A$ constant, noethérien, annulé par un entier $n$ 
     inversible sur $S$, $f:X=Y\setminus D\to Y$ l'inclusion du complément 
     d'un diviseur $D$ sur $Y$, à croisements normaux rel. à $S$ 
-    \PrintCite{SGA~1 XIII 2.1}{\cite[XIII 2.1]{sga1}}. Soit $E$ un faisceau de $A$-modules sur $X$ 
+    (\PrintCite{SGA~1 XIII 2.1}{\cite[XIII 2.1]{sga1}}). Soit $E$ un faisceau de $A$-modules sur $X$ 
     vérifiant l'une des conditions suivantes: 
 \PrintPage{255}    \begin{enumerate}[(i)]
       \item $E$ est localement constant constructible et modérément 
@@ -13873,7 +13874,7 @@ groupes non commutatifs, le lecteur se reportera à \PrintCite{SGA~1 XIII}{\cite
 Esquissons la démonstration dans le cas (i). La question est locale au 
 voisinage d'un point $y$ de $Y$. On peut supposer $D$ somme de diviseurs 
 lisses, $D=\sum_{i=1}^m D_i$. En vertu du lemme d'Abhyankar relatif 
-\PrintCite{SGA~1 XIII 5.5}{\cite[XIII 5.5]{sga1}}, on peut, au voisinage de $y$, trivialiser $E$ par un 
+(\PrintCite{SGA~1 XIII 5.5}{\cite[XIII 5.5]{sga1}}), on peut, au voisinage de $y$, trivialiser $E$ par un 
 revêtement fini $\widetilde Y\to Y$ de la forme 
 $\widetilde Y=Y[T_1,\dots,T_r]/(T_1^{n_1}-t_1,\dots,T_r^{n_r}-t_r)$ où les 
 $t_i$ sont des équations locales des diviseurs lisses passant par $y$, et les 
@@ -13884,7 +13885,7 @@ projection, $g^\ast E$ est constant. Comme $E$ s'injecte dans $g_\ast g^\ast E$
 et que le quotient est modérément ramifié, un dévissage facile ramène 
 au cas où $E$ est constant. Notons $p:X\to S$, $q:Y\to S$ les 
 projections, et, pour $1\leqslant i\leqslant m$, $\var[FR-0266]{f_i:Y\setminus D_i \to D}{f_i:Y\setminus D_i \to Y}{S45-SOL-1063}$ 
-l'inclusion canonique. Du théorème de pureté relatif \PrintCite{SGA~4 XVI 3.7}{\cite[XVI 3.7]{sga4}} 
+l'inclusion canonique. Du théorème de pureté relatif (\PrintCite{SGA~4 XVI 3.7}{\cite[XVI 3.7]{sga4}}) 
 on déduit aisément, par récurrence sur $m$, que, pour tout $A$-module 
 localement constant $M$ sur $S$, la flèche canonique 
 \begin{equation*}\tag{1.3.3.1}\label{VII:eq:5-1-3-3-1} % originally 1.3.3.1
@@ -13914,20 +13915,20 @@ est un isomorphisme pour tout $M\in\ob\eD^+(S)$.
 
 On comparera les formules \eqref{VII:eq:5-1-3-3-2} aux formules analogues en 
 cohomologie entière dans le \mbox{cas} $S=\spec(\dC)$ (voir par exemple 
-\PrintCite{[2, 3.1]}{\cite[3.1]{de71-2}}), qui résultent de ce que, localement pour la topologie 
+\PrintCite{[2] 3.1}{\cite[3.1]{de71-2}}), qui résultent de ce que, localement pour la topologie 
 classique, le complément de $D$ a le type d'homotopie d'un tore. 
 
 Par passage à la limite, on déduit de \eqref{VII:eq:5-1-3-3-2} des formules 
 similaires en cohomologie $\ell$-adique, i.e. avec $\dZ/n$ remplacé par 
 $\dZ_\ell$ ($\ell$ un nombre premier inversible sur $S$). Supposons 
 $q:Y\to S$ propre et lisse. Il découle alors des conjectures de Weil 
-\PrintCite{[3, 4]}{\cite{de74,de80}} que la suite spectrale de Leray 
+(\PrintCite{[3], [4]}{\cite{de74,de80}}) que la suite spectrale de Leray 
 \[
   E_2^{i j} = \eR^i q_\ast \eR^j f_\ast \dZ_\ell \Rightarrow \eR^\ast p_\ast \dZ_\ell 
 \]
-dégénère en $E_3$ modulo torsion \PrintCite{[1, \S 6]}{\cite[\S 6]{de71-1}}. Le même 
+dégénère en $E_3$ modulo torsion (\PrintCite{[1] \S 6}{\cite[\S 6]{de71-1}}). Le même 
 phénomène se produit en cohomologie entière dans le cas 
-$S=\spec(\dC)$, voir (loc.\ cit.) et \PrintCite{[2, 3.2.13]}{\cite[3.2.13]{de71-2}}. 
+$S=\spec(\dC)$, voir (loc.\ cit.) et (\PrintCite{[2] 3.2.13}{\cite[3.2.13]{de71-2}}). 
 
 
 
@@ -14027,8 +14028,8 @@ Les hypothèses précédentes sont vérifiées notamment lorsque $A$ est
 noethérien, annulé par un entier $n$ inversible sur $S$, $f$ propre et 
 lisse, et $E$ à cohomologie localement constante (propreté cohomologique 
 des morphismes propres (\ref{VII:5-1-3}), et locale acyclicité des morphismes 
-lisses \PrintCite{SGA~4 XV}{\cite[XV]{sga4}}). On retrouve le ``théorème de spécialisation'' 
-\PrintCite{SGA~4 XVI 2.1}{\cite[XVI 2.1]{sga4}}. 
+lisses (\PrintCite{SGA~4 XV}{\cite[XV]{sga4}})). On retrouve le ``théorème de spécialisation'' 
+(\PrintCite{SGA~4 XVI 2.1}{\cite[XVI 2.1]{sga4}}). 
 
 D'autre part, \ref{VII:5-1-1} a la conséquence suivante: 
 
@@ -14102,7 +14103,7 @@ est un isomorphisme. Mais cette flèche s'identifie à
 
 L'hypothèse de \ref{VII:5-2-7} sur $q$ est vérifiée notamment lorsque $q$ 
 est lisse, et que $A$ est annulé par un entier $n$ inversible sur $S$ 
-\PrintCite{SGA~4 XV}{\cite[XV]{sga4}}. D'autre part, si les hypothèses de \ref{VII:5-2-7} sont 
+(\PrintCite{SGA~4 XV}{\cite[XV]{sga4}}). D'autre part, si les hypothèses de \ref{VII:5-2-7} sont 
 vérifiées après tout changement de base $S'\to S$, on conclut alors que 
 $p$ est universellement localement acyclique rel.\ à $E$. De ces remarques 
 découle en particulier l'énoncé \ref{VII:2-14}. 
@@ -14191,9 +14192,9 @@ $F\in\ob\eD^+(S'',A^\circ)$, la flèche canonique
 est un isomorphisme. 
 \end{proposition}
 
-On comparera cet énoncé avec \PrintCite{SGA~4 XV 1.17}{\cite[XV 1.17]{sga4}}. 
+On comparera cet énoncé avec (\PrintCite{SGA~4 XV 1.17}{\cite[XV 1.17]{sga4}}). 
 
-Démontrons \ref{VII:5-2-10}. On se ramène facilement à$S=S'$, 
+Démontrons \ref{VII:5-2-10}. On se ramène facilement à $S=S'$, 
 strictement local, et $F$ constructible, concentré en degré $0$. On 
 résout alors $F$ à droite par des sommes finies de faisceaux de la forme 
 $u_\ast M$, où $u:t\to S$ est un point géométrique et $M$ un 
@@ -16416,7 +16417,7 @@ Lire $u$ au lieu de $U$ et 3.1.16.1 au lieu de 3.1.11.1.
 \chapter*{Apparat des corrections}
 \markboth{Apparat des corrections}{Apparat des corrections}
 \addcontentsline{toc}{chapter}{Apparat des corrections}
-Chaque numéro correspond à un lieu précis du texte corrigé. Les fragments qui ne peuvent pas être composés isolément (délimiteur ouvert, commande mathématique incomplète, fragment de diagramme) sont reproduits exactement en notation TeX. Les réparations de transcription communes aux trois formes ne figurent pas ici. Les justifications complètes sont consignées dans \texttt{MISPRINTS\_45.tsv}. Les numéros 313 à 328 ont été ajoutés le 22 décembre 2026, après vérification sur l'imprimé~; leurs raisons sont dans \texttt{CORRECTIONS\_SGA4HALF\_20261222.tsv} (dépôt \url{https://github.com/KokunoYumeto/sga-fr}, dossier \texttt{records/sga4\_5}). Dans le texte, ces numéros se trouvent parmi les autres, à leur page.
+Chaque numéro correspond à un lieu précis du texte corrigé. Les fragments qui ne peuvent pas être composés isolément (délimiteur ouvert, commande mathématique incomplète, fragment de diagramme) sont reproduits exactement en notation TeX. Les réparations de transcription communes aux trois formes ne figurent pas ici. Les justifications complètes sont consignées dans \texttt{MISPRINTS\_45.tsv}. Les numéros 313 à 328 ont été ajoutés le 22 décembre 2026, après vérification sur l'imprimé~; leurs raisons sont dans \texttt{CORRECTIONS\_SGA4HALF\_20261222.tsv} (dépôt \url{https://github.com/KokunoYumeto/sga-fr}, dossier \texttt{records/sga4\_5}). Dans le texte, ces numéros se trouvent parmi les autres, à leur page. Les numéros 15, 92, 94, 105, 118 et 197 ne sont plus employés~: en ces lieux l'imprimé a la bonne leçon, et la faute ne se trouvait que dans la composition \LaTeX{} dont cette édition est partie.
 \begingroup\small
 \begin{description}
 \item[\hypertarget{apparatus:FR-0001}{1}] Page \hyperlink{printpage:fr:III}{III}\quad\texttt{SGA45-CORR-0001}
@@ -16474,10 +16475,6 @@ Chaque numéro correspond à un lieu précis du texte corrigé. Les fragments qu
 \item[\hypertarget{apparatus:FR-0014}{14}] Page \hyperlink{printpage:fr:28}{28}\quad\texttt{S45-SOL-0094}
 \par\noindent\textbf{Imprimé:} \(A_K\)
 \par\noindent\textbf{Corrigé:} \(A_{K'}\)
-\smallskip
-\item[\hypertarget{apparatus:FR-0015}{15}] Page \hyperlink{printpage:fr:30}{30}\quad\texttt{S45-SOL-0103}
-\par\noindent\textbf{Imprimé:} \((\bar K\otimes_K K')^*/\bar k^*\)
-\par\noindent\textbf{Corrigé:} \((\bar K\otimes_K K')^*/\bar K^*\)
 \smallskip
 \item[\hypertarget{apparatus:FR-0016}{16}] Page \hyperlink{printpage:fr:32}{32}\quad\texttt{S45-SOL-0114}
 \par\noindent\textbf{Imprimé:} \(g(X_{i j})\)
@@ -16786,17 +16783,9 @@ $\dZ_\ell$-faisceau
 \par\noindent\textbf{Imprimé:} \(\tr(u_x,\sG_x)\)
 \par\noindent\textbf{Corrigé:} \(\tr(u_x,\bar\sG_x)\)
 \smallskip
-\item[\hypertarget{apparatus:FR-0092}{92}] Page \hyperlink{printpage:fr:127}{127}\quad\texttt{S45-ASTRA-R-0020}
-\par\noindent\textbf{Imprimé:} l'endomorphisme $u_x$ de $\sG_x$
-\par\noindent\textbf{Corrigé:} l'endomorphisme $u_x$ de $\bar\sG_x$
-\smallskip
 \item[\hypertarget{apparatus:FR-0093}{93}] Page \hyperlink{printpage:fr:133}{133}\quad\texttt{S45-SOL-0539}
 \par\noindent\textbf{Imprimé:} qui nous reservirons
 \par\noindent\textbf{Corrigé:} qui nous resserviront
-\smallskip
-\item[\hypertarget{apparatus:FR-0094}{94}] Page \hyperlink{printpage:fr:137}{137}\quad\texttt{S45-ASTRA-R-0040}
-\par\noindent\textbf{Imprimé:} Kunneth
-\par\noindent\textbf{Corrigé:} K\"unneth
 \smallskip
 \item[\hypertarget{apparatus:FR-0095}{95}] Page \hyperlink{printpage:fr:137}{137}\quad\texttt{S45-SOL-0552}
 \par\noindent\textbf{Imprimé:} \(V^\vee\otimes V\otimes W^\vee\otimes W\to k\)
@@ -16837,10 +16826,6 @@ $\dZ_\ell$-faisceau
 \item[\hypertarget{apparatus:FR-0104}{104}] Page \hyperlink{printpage:fr:145}{145}\quad\texttt{S45-SOL-0593}
 \par\noindent\textbf{Imprimé:} où le cup-produit peut se calculer dans $\h^*(X,\dZ/n)$.
 \par\noindent\textbf{Corrigé:} où le cup-produit peut se calculer dans $\h^*(X,\dZ/n(c))$.
-\smallskip
-\item[\hypertarget{apparatus:FR-0105}{105}] Page \hyperlink{printpage:fr:146}{146}\quad\texttt{S45-ASTRA-R-0033}
-\par\noindent\textbf{Imprimé:} \PrintCite{SGA~4 XVII \S2}{\cite[XVII \S2]{sga4}}
-\par\noindent\textbf{Corrigé:} \PrintCite{SGA~4 XVIII \S2}{\cite[XVIII \S2]{sga4}}
 \smallskip
 \item[\hypertarget{apparatus:FR-0106}{106}] Page \hyperlink{printpage:fr:146}{146}\quad\texttt{S45-SOL-0600}
 \par\noindent\textbf{Imprimé:} \(u:Z\to \dA_S^d\)
@@ -16889,10 +16874,6 @@ $\dZ_\ell$-faisceau
 \item[\hypertarget{apparatus:FR-0117}{117}] Page \hyperlink{printpage:fr:150}{150}\quad\texttt{S45-SOL-0619}
 \par\noindent\textbf{Imprimé:} D'après (iv)
 \par\noindent\textbf{Corrigé:} D'après (iii)
-\smallskip
-\item[\hypertarget{apparatus:FR-0118}{118}] Page \hyperlink{printpage:fr:151}{151}\quad\texttt{S45-ASTRA-R-0041}
-\par\noindent\textbf{Imprimé:} Kunneth
-\par\noindent\textbf{Corrigé:} K\"unneth
 \smallskip
 \item[\hypertarget{apparatus:FR-0119}{119}] Page \hyperlink{printpage:fr:151}{151}\quad\texttt{S45-SOL-0621}
 \par\noindent\textbf{Imprimé:} $2(q-N)$ $\eta_{XY}:\h^*(Y)(N-q)\to \h^*(X)$
@@ -17205,10 +17186,6 @@ $\dZ_\ell$-faisceau
 \item[\hypertarget{apparatus:FR-0196}{196}] Page \hyperlink{printpage:fr:205}{205}\quad\texttt{S45-SOL-0847}
 \par\noindent\textbf{Imprimé:} \(\sK_m((\chi_i)_{i\in I})\)
 \par\noindent\textbf{Corrigé:} \(\sK_n((\chi_i)_{i\in I})\)
-\smallskip
-\item[\hypertarget{apparatus:FR-0197}{197}] Page \hyperlink{printpage:fr:205}{205}\quad\texttt{S45-SOL-0849}
-\par\noindent\textbf{Imprimé:} $T_0 V_0$ s'annule
-\par\noindent\textbf{Corrigé:} $T_0 v_0$ s'annule
 \smallskip
 \item[\hypertarget{apparatus:FR-0198}{198}] Page \hyperlink{printpage:fr:205}{205}\quad\texttt{S45-SOL-0850}
 \par\noindent\textbf{Imprimé:} sur $\pi^{-1}(Q_0)$
